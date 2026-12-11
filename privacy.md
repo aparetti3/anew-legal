@@ -2,7 +2,9 @@
 
 **Anew**
 
-Last updated: 10/14/2026
+Anew is published by The Gauntlet LLC, an Idaho limited liability company. In this policy, "we", "us" and "our" mean The Gauntlet LLC.
+
+Last updated: 12/11/2026
 
 ## The short version
 
@@ -66,4 +68,4 @@ If this policy changes, the new version will be posted at this address with a ne
 
 ## Contact
 
-aparetti3@gmail.com
+support@thegauntletllc.com

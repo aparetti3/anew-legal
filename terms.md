@@ -2,7 +2,9 @@
 
 **Anew**
 
-Last updated: 10/14/2026
+Anew is published by The Gauntlet LLC, an Idaho limited liability company. In these terms, "we", "us" and "our" mean The Gauntlet LLC.
+
+Last updated: 12/11/2026
 
 By downloading or using Anew, you agree to these terms. If you do not agree, please do not use the app.
 
@@ -35,7 +37,7 @@ Because they are stored only on your device, they are not backed up by us. If yo
 
 ## Our content
 
-The affirmation library, the name Anew, the app's design, and its code are owned by us and protected by copyright. You may use them within the app for your own personal use. You may not copy, redistribute, resell, or publish the affirmation library, in whole or in substantial part, or use it to build or train a competing product.
+The affirmation library, the name Anew, the app's design, and its code are owned by The Gauntlet LLC and protected by copyright. You may use them within the app for your own personal use. You may not copy, redistribute, resell, or publish the affirmation library, in whole or in substantial part, or use it to build or train a competing product.
 
 Sharing an individual affirmation with a friend is fine and encouraged.
 
@@ -73,4 +75,4 @@ These terms are governed by the laws of Idaho, United States of America, without
 
 ## Contact
 
-aparetti3@gmail.com
+support@thegauntletllc.com
