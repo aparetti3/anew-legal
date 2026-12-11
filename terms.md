@@ -75,4 +75,4 @@ These terms are governed by the laws of Idaho, United States of America, without
 
 ## Contact
 
-support@thegauntletllc.com
+hello@thegauntletllc.com
